@@ -11,7 +11,7 @@
 
 ?>
 
-	<footer id="colophon" class="site-footer band-sand">
+	<footer id="colophon" class="site-footer <?= wp_count_posts()->publish == 0 ? 'band' : 'band-sand' ?>">
 		<div class="wrap site-info">
 			<p>
 				<?php
