@@ -26,7 +26,7 @@ while ( have_posts() ) :
 			<div class="hero-text">
 				<span class="eyebrow"><?php esc_html_e( 'O artystce', 'wabi-sabi' ); ?></span>
 				<h1 class="view-title"><?php the_title(); ?></h1>
-				<p class="lede"><?php esc_html_e( 'Malarka i artystka książki.', 'wabi-sabi' ); ?></p>
+				<!--<p class="lede"><?php esc_html_e( 'Malarka i artystka książki.', 'wabi-sabi' ); ?></p>-->
 				<div class="about-body">
 					<?php the_content(); ?>
 
