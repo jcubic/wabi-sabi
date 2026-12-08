@@ -35,3 +35,11 @@ function wabi_sabi_pingback_header() {
 	}
 }
 add_action( 'wp_head', 'wabi_sabi_pingback_header' );
+
+
+function wabi_sabi_all_artworks( $query ) {
+    if ( ! is_admin() && $query->is_main_query() && $query->is_post_type_archive( 'artwork' ) ) {
+        $query->set( 'posts_per_page', -1 );
+    }
+}
+add_action( 'pre_get_posts', 'wabi_sabi_all_artworks' );
