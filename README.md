@@ -46,5 +46,4 @@ Copyright (c) 2026 [Jakub T. Jankiewicz](https://jakub.jankiewicz.org/)
 
 Released under the GNU General Public License v2 or later. See [LICENSE](LICENSE) for details.
 This theme is a derivative of [_s](https://github.com/Automattic/_s), (C) 2012-2020 Automattic,
-Inc., also GPLv2 or later — WordPress themes must stay GPL-compatible, so this isn't MIT-licensed
-like my other projects.
+Inc., also GPLv2 or later
